@@ -70,7 +70,7 @@
 **方式 A（推荐，分享用）**：打包 zip 后在 Qoder「扩展管理 → 本地 Plugin → 导入/安装」选择 zip。
 ```sh
 cd zotero-library
-zip -r ../zotero-library.zip .qoder-plugin .mcp.json server.mjs app.html app.js assets skills scripts README.md
+zip -r ../zotero-library.zip .qoder-plugin .mcp.json server.mjs app.html app.js assets skills scripts README.md LICENSE .gitignore
 ```
 zip 根目录直接含 `.qoder-plugin/plugin.json`。
 
@@ -137,6 +137,7 @@ node scripts/smoke.mjs      # 协议冒烟（30 项）
 node scripts/fullcheck.mjs  # 全量功能检查（55 项，含净零写往返）
 node scripts/harness.mjs    # 模拟宿主 http://127.0.0.1:8765，浏览器验证界面
 node scripts/make-icons.mjs # 重新生成入口图标
+node scripts/make-market-icon.mjs # 重新生成市场 Z 图标
 ```
 
 目录结构：
@@ -148,7 +149,7 @@ zotero-library/
 ├── app.html / app.js           # MCP App 界面（自包含，明暗主题）
 ├── assets/                     # pdf.js 3.11.174 + cmaps(169) + standard_fonts(16) + 图标
 ├── skills/zotero-library/SKILL.md
-├── scripts/                    # smoke / fullcheck / harness / make-icons
+├── scripts/                    # smoke / fullcheck / harness / make-icons / make-market-icon
 ├── docs/screenshots/           # 界面预览图（16:9，README 展示用）
 └── README.md
 ```
