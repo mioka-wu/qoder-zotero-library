@@ -11,6 +11,16 @@
 
 ---
 
+## 界面预览
+
+| 浏览与检索 | 条目详情 |
+| :---: | :---: |
+| ![浏览与检索](docs/screenshots/1-browse.png) | ![条目详情](docs/screenshots/2-detail.png) |
+| **PDF 精读** | **暗色主题** |
+| ![PDF 精读](docs/screenshots/3-reader.png) | ![暗色主题](docs/screenshots/4-dark.png) |
+
+---
+
 ## 1. 功能总览
 
 ### 浏览与检索
@@ -139,6 +149,7 @@ zotero-library/
 ├── assets/                     # pdf.js 3.11.174 + cmaps(169) + standard_fonts(16) + 图标
 ├── skills/zotero-library/SKILL.md
 ├── scripts/                    # smoke / fullcheck / harness / make-icons
+├── docs/screenshots/           # 界面预览图（16:9，README 展示用）
 └── README.md
 ```
 
