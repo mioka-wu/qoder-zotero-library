@@ -36,6 +36,7 @@ const parentPage = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>Zote
 <b>Host harness</b><div><button id="light">Light</button><button id="dark">Dark</button></div>
 <div>Context items: <span id="ctxn">0</span></div><div id="log"></div></div></div>
 <script>
+if(location.search.includes("showcase")){const st=document.createElement("style");st.textContent="#side{display:none}#wrap{display:block}#frame{flex:none;width:1280px;height:720px;border:0}body{margin:0}";document.head.appendChild(st);}
 const frame=document.getElementById("frame");const log=document.getElementById("log");
 function addLog(t){log.textContent+=t+"\\n";log.scrollTop=log.scrollHeight;}
 let ctx=[];

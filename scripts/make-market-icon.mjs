@@ -1,4 +1,4 @@
-// Generate the marketplace extension icon: rounded red square + white bookshelf glyph.
+// Generate the marketplace extension icon: Zotero-style rounded red square + bold white "Z".
 import { deflateSync } from "node:zlib"
 import { writeFileSync } from "node:fs"
 import { fileURLToPath } from "node:url"
@@ -17,8 +17,17 @@ function rr(x, y, w, h, r) {
   }
 }
 const bg = rr(0, 0, S, S, 56)
-const glyph = [rr(44, 52, 44, 156, 10), rr(104, 76, 44, 132, 10), rr(164, 96, 44, 112, 10), rr(32, 212, 192, 14, 6)]
-const inGlyph = (px, py) => glyph.some(s => s(px, py))
+// Bold white "Z": top bar, bottom bar, and a thick diagonal from top-right to bottom-left.
+const bars = [rr(64, 64, 128, 28, 6), rr(64, 164, 128, 28, 6)]
+function diag(px, py) {
+  const x1 = 178, y1 = 80, x2 = 78, y2 = 176
+  const dx = x2 - x1, dy = y2 - y1
+  const t = Math.max(0, Math.min(1, ((px - x1) * dx + (py - y1) * dy) / (dx * dx + dy * dy)))
+  const cx = x1 + t * dx, cy = y1 + t * dy
+  const ddx = px - cx, ddy = py - cy
+  return ddx * ddx + ddy * ddy <= 14 * 14
+}
+const inGlyph = (px, py) => bars.some(s => s(px, py)) || diag(px, py)
 function crc32(buf) {
   let table = crc32.table
   if (!table) {
