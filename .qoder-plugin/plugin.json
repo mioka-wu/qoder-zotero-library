@@ -1,0 +1,8 @@
+{
+  "name": "zotero-library",
+  "displayName": "Zotero 文献库",
+  "version": "0.1.0",
+  "description": "把 Zotero 文献库接进 Qoder：分类/标签浏览、PDF 精读与续读、划词摘录/翻译/整篇引用进对话、标注与笔记管理、RIS/BibTeX/CSV/Markdown 导出，并让 AI 检索、整理、导入文献（Zotero 本地 API + 集成 MCP 桥接，默认只读、写需授权）。",
+  "author": { "name": "Adapted from peijiping/dsh-plugin-zotero (MIT)" },
+  "keywords": ["qoder-plugin", "zotero", "literature", "research", "mcp-app"]
+}
