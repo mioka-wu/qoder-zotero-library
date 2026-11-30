@@ -146,6 +146,17 @@ zotero-library/
 - [Zotero 中文社区插件商店](https://zotero-chinese.github.io/plugins/)：借鉴 Ethereal Style/上游 journal-tags 的期刊指标展示、Highlight color descriptions 的颜色语义标签。
 - 未整合（重复/冲突/重依赖）：Translate/PDF2zh/Better Notes/Awesome GPT/llm-for-zotero/PapersGPT/AI-Butler（重复）、54yyyu Agent/ZotSeek/MCP Bridge（MCP 冲突）、Sci-Hub 类（合规）、MinerU/Docling/Notero（重依赖/外部服务）。
 
-## 10. 许可
+## 10. 致谢 / Acknowledgements
+
+本插件的设计、实现与验证过程中使用了以下模型与平台，特此致谢：
+
+- **模型：Qwen-4.0-Max** —— 用于代码生成、方案分析与文档撰写辅助。
+- **AI 平台：Qoder CN** —— 提供 MCP App / 插件的运行与开发环境。
+
+This plugin was designed, implemented, and verified with the assistance of the **Qwen-4.0-Max** model and the **Qoder CN** AI platform. We gratefully acknowledge their support.
+
+亦感谢上游与社区开源项目（见第 9 节参考项目）。
+
+## 11. 许可
 
 MIT（与原项目一致）。pdf.js 资产 Apache-2.0。
