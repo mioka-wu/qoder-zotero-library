@@ -5,6 +5,9 @@
 - **版本**：0.1.0　**许可**：MIT　**形态**：Qoder 本地 Plugin（MCP App + MCP Server + Skill）
 - **运行时**：Qoder 内置 Node（`${QODER_NODE_RUNTIME}`），零第三方依赖
 - **数据通道**：Zotero 本地 API（`127.0.0.1:23119`，只读为主）+ Zotero 集成 MCP 桥接（`127.0.0.1:23120/mcp`，写操作）+ 本地 API 授权写（标注/笔记）
+- **仓库**：https://github.com/mioka-wu/qoder-zotero-library
+- **Release**：https://github.com/mioka-wu/qoder-zotero-library/releases/tag/v0.1.0
+- **插件包下载**：https://github.com/mioka-wu/qoder-zotero-library/releases/download/v0.1.0/zotero-library-0.1.0.zip
 
 ---
 
@@ -60,6 +63,8 @@ cd zotero-library
 zip -r ../zotero-library.zip .qoder-plugin .mcp.json server.mjs app.html app.js assets skills scripts README.md
 ```
 zip 根目录直接含 `.qoder-plugin/plugin.json`。
+
+或直接从 Release 下载插件包：https://github.com/mioka-wu/qoder-zotero-library/releases/download/v0.1.0/zotero-library-0.1.0.zip
 
 **方式 B（手动）**：把本目录复制到 `~/.qoder-cn/plugins/cache/local/zotero-library/0.1.0/`，在 `~/.qoder-cn/plugins/installed_plugins_v2.json` 的 `plugins` 增加 `"zotero-library@local"` 条目（scope=user、installPath 指向该目录、version=0.1.0），并在 `~/.qoder-cn/settings.json` 的 `enabledPlugins` 置 `"zotero-library@local": true`。重启 Qoder 或重载插件。
 
