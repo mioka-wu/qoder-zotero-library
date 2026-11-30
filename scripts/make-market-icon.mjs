@@ -65,5 +65,5 @@ for (let y = 0; y < S; y++) { raw[y * (S * 4 + 1)] = 0; rgba.copy(raw, y * (S * 
 const ihdr = Buffer.alloc(13); ihdr.writeUInt32BE(S, 0); ihdr.writeUInt32BE(S, 4); ihdr[8] = 8; ihdr[9] = 6
 const png = Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), chunk("IHDR", ihdr), chunk("IDAT", deflateSync(raw, { level: 9 })), chunk("IEND", Buffer.alloc(0))])
 writeFileSync(join(root, "assets", "icon-market.png"), png)
-writeFileSync(join(root, "..", "publisher-icon.png"), png)
+writeFileSync(join(root, "..", "submission", "icon.png"), png)
 console.log("market icon bytes:", png.length)
